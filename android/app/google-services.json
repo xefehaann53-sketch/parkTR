@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "690567049780",
+    "project_id": "parktr-40fc4",
+    "storage_bucket": "parktr-40fc4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690567049780:android:881ac025f8cf51e66cd061",
+        "android_client_info": {
+          "package_name": "com.example.parktr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5nI5rxWD2oofjSw8xhRVK9yKnxq22BAM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690567049780:android:5312cc6ab46486bd6cd061",
+        "android_client_info": {
+          "package_name": "com.parktr.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5nI5rxWD2oofjSw8xhRVK9yKnxq22BAM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
